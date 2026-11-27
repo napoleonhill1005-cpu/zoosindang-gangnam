@@ -8,7 +8,9 @@
 ## 파일 구조
 - index.html — 앱 전체. HTML + CSS + JS가 한 파일에 들어있음 (약 4,900줄)
 - manifest.json — PWA 설정
-- sw.js — 오프라인 지원 service worker (index.html은 network-first)
+- sw.js — 오프라인 지원 service worker (HTML 페이지는 network-first, 페이지별로 따로 캐시)
+- pb.html — PB 프렙 계산기 (빌드 결과물, 직접 수정 금지)
+- pb/ — PB 계산기 소스: data.json(레시피), template.html(화면·계산 로직), build.py
 - images/ — 메뉴 사진 (webp)
 - icon-192.png, icon-512.png, apple-touch-icon.png — 앱 아이콘
 
@@ -31,6 +33,11 @@
   항목 순서를 옮겨도 data-ck는 그대로 둘 것
 - 보조 설명은 .check-text 안 <em> — '설명' 버튼(injectDescButtons)으로 펼침
 - 진동벨·청소 매뉴얼은 아코디언(.list-item) 구성
+
+## PB 프렙 계산기 (2026-11, PB-zooshindang 저장소에서 이전)
+- 홈 화면 '홀 관리 매뉴얼' 아래 버튼 → pb.html (별도 페이지, 다크 테마, 자체 CSS 변수)
+- 수정 방법: pb/data.json 또는 pb/template.html 수정 → `python3 pb/build.py` → pb.html 재생성 후 커밋
+- 상단 '← 홈' 버튼으로 index.html 복귀
 
 ## 외부 연동
 - 없음. 바텐더 코멘트(Google Sheets 연동)는 미사용으로 제거됨 (2026-08)
