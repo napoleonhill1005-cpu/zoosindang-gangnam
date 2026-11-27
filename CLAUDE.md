@@ -35,7 +35,7 @@
 - 진동벨·청소 매뉴얼은 아코디언(.list-item) 구성
 
 ## PB 프렙 계산기 (2026-11, PB-zooshindang 저장소에서 이전)
-- 홈 화면 '홀 관리 매뉴얼' 아래 버튼 → pb.html (별도 페이지, 다크 테마, 자체 CSS 변수)
+- 홈 화면 '주류 카테고리' 바로 아래 버튼 → pb.html (별도 페이지, 다크 테마, 자체 CSS 변수)
 - 수정 방법: pb/data.json 또는 pb/template.html 수정 → `python3 pb/build.py` → pb.html 재생성 후 커밋
 - 상단 '← 홈' 버튼으로 index.html 복귀
 
